@@ -2,8 +2,7 @@
 exo__Asset_uid: aefdb1a3-ae87-4d4e-93fb-fb989a243c0c
 exo__Asset_isDefinedBy: "[[1fa4b6b1-d630-417f-b0e6-c99cf9b938b6]]"
 exo__Asset_createdAt: 2026-06-22T01:22:44+05:00
-exo__Asset_updatedAt: 2026-09-16T09:23:04
-exo__Asset_createdBy: "[[de20a3f1-7483-4714-ab28-b45f5cf02c76|ExoAssistant]]"
+exo__Asset_updatedAt: 2026-12-05T03:53:54
 exo__Instance_class:
   - "[[a49f95ba-e0a7-43b9-b9e5-30946d1fce36|req__RequirementBindingClass]]"
 exo__Asset_description: Component test (.test.tsx / jsdom). Does NOT satisfy the P0 binding-class floor alone (jsdom is not real-prod-exercising; classified below-floor, like unit).
